@@ -392,7 +392,7 @@ async function streamBulk(
 // for non-paper (digital-only, e.g. Alchemy) cards, which stay out of the
 // in-memory view as before.
 function toCanonical(c: RawCard): CanonicalRecord | null {
-    if (!c.games?.includes('paper')) return null;
+    // if (!c.games?.includes('paper')) return null;
     // Transform/modal-DFC cards omit top-level colors/mana_cost/image_uris; fall
     // back to the per-face front values.
     const front = c.card_faces?.[0];
